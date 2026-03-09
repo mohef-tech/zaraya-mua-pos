@@ -31,6 +31,23 @@ dependencies:
   flutter:
     sdk: flutter
 
+  #1. Database Offline (Hive)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # 2. State Management (Provider)
+  provider: ^6.1.1
+
+  # 3. Fitur Nota (PDF & Share) - Warisan project lama
+  pdf: ^3.10.4
+  printing: ^5.11.0
+  intl: ^0.18.1     # Untuk format Rp
+  path_provider: ^2.1.1 # Untuk cari lokasi simpan file
+
+  # 4. Utilitas
+  uuid: ^4.2.1      # Untuk bikin ID unik transaksi
+  google_fonts: ^6.1.0
+
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
@@ -38,6 +55,10 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  
+  # Tambahkan 2 ini (Tukang Generate):
+  build_runner: ^2.4.6
+  hive_generator: ^2.0.1
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
