@@ -1,16 +1,31 @@
-# mua_pos_system
+# Sistem POS Kasir & Nota Otomatis - Zaraya MUA Sidoarjo 💄
 
-A new Flutter project.
+## 📝 Ringkasan Proyek
+Aplikasi Point of Sale (POS) berbasis **Flutter** yang dirancang khusus untuk **Zaraya MUA Sidoarjo**. Aplikasi ini mendigitalisasi proses transaksi dan mengotomatiskan pembuatan nota cetak untuk meningkatkan efisiensi operasional bisnis jasa Make up wedding.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+### ✨ Fitur Utama
+* **Manajemen Transaksi:** Pencatatan pesanan secara *real-time* dengan antarmuka yang bersih.
+* **Otomatisasi Nota:** Integrasi fitur cetak nota instan untuk setiap transaksi pelanggan.
+* **Pemantauan Omzet:** Fitur dashboard untuk melihat total pendapatan harian secara otomatis.
+* **Riwayat Transaksi:** Pencatatan riwayat transaksi yang terorganisir untuk memudahkan audit berkala.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 🛠️ Detail Teknis
+* **Framework:** Flutter (Dart).
+* **State Management:** Menggunakan Provider untuk penanganan data transaksi yang reaktif.
+* **Fitur Utama:** PDF Generation & Transaction Tracking.
+* **Target OS:** Android / iOS (Mobile-first).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+### 💡 Masalah & Solusi
+* **Masalah:** Pencatatan transaksi manual dan pembuatan nota tulis tangan seringkali memakan waktu dan rentan terhadap kesalahan hitung.
+* **Solusi:** Mengembangkan aplikasi mobile yang mempercepat proses input data dan menghasilkan nota digital/cetak secara otomatis, sehingga pemilik bisnis bisa lebih fokus pada pelayanan klien.
+
+---
+
+### 🤖 Alur Kerja AI-Augmented
+Pengembangan aplikasi ini mengintegrasikan **alur kerja AI-Augmented** dalam penyusunan dokumentasi teknis dan optimasi struktur kode, memastikan aplikasi tetap skalabel dan mudah dipelihara di masa mendatang.
