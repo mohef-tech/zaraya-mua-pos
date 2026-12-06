@@ -29,3 +29,9 @@ Aplikasi Point of Sale (POS) berbasis **Flutter** yang dirancang khusus untuk **
 
 ### 🤖 Alur Kerja AI-Augmented
 Pengembangan aplikasi ini mengintegrasikan **alur kerja AI-Augmented** dalam penyusunan dokumentasi teknis dan optimasi struktur kode, memastikan aplikasi tetap skalabel dan mudah dipelihara di masa mendatang.
+
+---
+
+## Butuh Aplikasi Kasir & Nota Serupa?
+
+Aplikasi ini dibuat khusus untuk Zaraya MUA Sidoarjo. Butuh aplikasi kasir dengan nota otomatis serupa untuk usaha jasa Anda? Konsultasikan lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
